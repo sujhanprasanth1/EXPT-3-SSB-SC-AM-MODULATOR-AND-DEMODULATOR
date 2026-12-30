@@ -39,12 +39,16 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/e753a0b7-bf6a-46e6-b167-2ab8461dbbff" />
 
 
 # CALCULATION 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6a5cd917-8bd5-4c5a-9652-c172fa133668" />
 
 
 # MODEL GRAPH 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7c8afe01-eab0-48b8-bdfd-7002af5e12d6" />
 
 
 # RESULT
+Thus the SSB wave have been generated successfully.
